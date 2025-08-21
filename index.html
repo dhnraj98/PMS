@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fuel Sale Tracker App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <button onclick="openTab('tab1')">Set Rates</button>
+  <button onclick="openTab('tab2')">Machine Sale</button>
+  <button onclick="openTab('tab3')">Fuel Sale Tracker</button>
+  <button onclick="openTab('tab4')">Quick Calc</button>
+</header>
+
+<!-- TAB 1: Set Rates -->
+<div id="tab1" class="tab-content">
+  <h2>Set Fuel Rates</h2>
+  <label>Petrol Rate (Rs/L)</label>
+  <input type="number" id="petrolRateTab1" placeholder="Enter Petrol Rate">
+  <label>Diesel Rate (Rs/L)</label>
+  <input type="number" id="dieselRateTab1" placeholder="Enter Diesel Rate">
+  <button class="main-btn" onclick="saveRates()">Save Rates</button>
+  <div class="totals">
+    <strong>Petrol Rate:</strong> Rs <span id="showPetrolRate">0</span><br>
+    <strong>Diesel Rate:</strong> Rs <span id="showDieselRate">0</span>
+  </div>
+</div>
+
+<!-- TAB 2: Machine Sale Calculator -->
+<div id="tab2" class="tab-content">
+  <h2>Machine Sale Calculator</h2>
+  <div class="flex">
+    <select id="fuelSelect">
+      <option value="Petrol">Petrol</option>
+      <option value="Diesel">Diesel</option>
+    </select>
+    <button class="main-btn" onclick="addMachine()">Add Machine</button>
+  </div>
+  <div id="machinesContainer"></div>
+  <button class="main-btn" onclick="calculateSales()">Calculate Sales</button>
+  <div class="totals totalSales" id="machineTotals"></div>
+</div>
+
+<!-- TAB 3: Fuel Sale Tracker -->
+<div id="tab3" class="tab-content">
+  <h2>Fuel Sale Tracker</h2>
+  <div class="fuel-inputs flex">
+    <div>
+      <label>Petrol (Liters)</label>
+      <input type="number" id="petrolLitersTab3" placeholder="Petrol liters">
+    </div>
+    <div>
+      <label>Diesel (Liters)</label>
+      <input type="number" id="dieselLitersTab3" placeholder="Diesel liters">
+    </div>
+  </div>
+  <label>Payment Type</label>
+  <select id="paymentType" onchange="toggleCustomerName()">
+    <option value="Cash">Cash</option>
+    <option value="Credit">Credit</option>
+  </select>
+  <div id="customerNameDiv">
+    <label for="customerName">Customer Name (for Credit)</label>
+    <input type="text" id="customerName" placeholder="Enter customer name">
+  </div>
+  <button class="main-btn" onclick="addTransactionTab3()" id="submitBtn">Add Transaction</button>
+  <div class="totals">
+    <strong>Total Cash:</strong> Rs <span id="totalCash">0</span><br>
+    <strong>Total Credit:</strong> Rs <span id="totalCredit">0</span>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Fuel Details</th>
+          <th>Payment</th>
+          <th>Total</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="transactionTable"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- TAB 4: Quick Calc -->
+<div id="tab4" class="tab-content">
+  <h2>Quick Fuel Calculator</h2>
+  <p>Diesel Rate: Rs <span id="dieselRateTab4">0</span>/L</p>
+  <p>Petrol Rate: Rs <span id="petrolRateTab4">0</span>/L</p>
+  <div class="flex">
+    <input type="number" id="dieselLtr" placeholder="Diesel (Ltr)" oninput="calculateAmountTab4()">
+    <input type="number" id="petrolLtr" placeholder="Petrol (Ltr)" oninput="calculateAmountTab4()">
+  </div>
+  <h4>Total Diesel Cost: Rs <span id="dieselAmount">0</span></h4>
+  <h4>Total Petrol Cost: Rs <span id="petrolAmount">0</span></h4>
+  <h3 class="totals">Total Amount: Rs <span id="totalAmount">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+/* ---------- GENERAL ---------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px 0;
+    gap: 12px;
+}
+
+header button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    /* emoji/icon space */
+    padding: 12px 22px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #5c6bc0, #3f51b5);
+}
+
+/* ---------- TAB CONTENT ---------- */
+.tab-content {
+    display: none;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+h2 {
+    color: #3f51b5;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* ---------- INPUTS ---------- */
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin: 6px 0 18px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #3f51b5;
+    outline: none;
+    box-shadow: 0 0 12px rgba(63, 81, 181, 0.2);
+}
+
+/* ---------- BUTTONS ---------- */
+button.main-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    /* for emoji/icon */
+    background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+button.main-btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #5c6bc0, #3f51b5);
+}
+
+button.main-btn span.icon {
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+/* ---------- FLEX ---------- */
+.flex {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.flex>* {
+    flex: none;
+}
+
+/* ---------- MACHINE ROW ---------- */
+.machine-row {
+    border: 1px solid #e0e0e0;
+    padding: 18px;
+    border-radius: 16px;
+    margin-bottom: 16px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.machine-row:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.machine-row h4 {
+    margin: 0;
+    color: #1e88e5;
+    font-weight: 600;
+}
+
+/* ---------- TOTALS ---------- */
+.totals {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    display: flex;
+    gap: 9px;
+}
+
+.totals strong {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #4CAF50;
+}
+
+.totals span {
+    font-weight: 600;
+}
+
+.totalSales {
+
+
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+
+}
+
+/* ---------- TABLE ---------- */
+.table-container {
+    margin-top: 25px;
+    max-height: 320px;
+    overflow-y: auto;
+    border-radius: 14px;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+thead {
+    background-color: #e8eaf6;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+th,
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+/* ---------- ACTION BUTTONS ---------- */
+td .action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin: 4px 2px;
+    padding: 7px 14px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-btn {
+    background-color: #2196f3;
+}
+
+.edit-btn:hover {
+    background-color: #1976d2;
+    transform: scale(1.05);
+}
+
+.delete-btn {
+    background-color: #f44336;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+    transform: scale(1.05);
+}
+
+/* ---------- REMOVE BUTTON ---------- */
+button#rm-machine {
+    padding: 5px;
+    margin: 12px 0;
+    background: #f44336;
+    border: none;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+
+    width: 115px;
+}
+.action-btn{
+    padding: 5px;
+    margin: 12px 0;
+    background: #f44336;
+    border: none;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 115px;
+}
+button#rm-machine:hover {
+    transform: translateY(-1px) scale(1.02);
+    background: #d32f2f;
+}
+
+/* ---------- CUSTOMER NAME DIV ---------- */
+#customerNameDiv {
+    display: none;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:768px) {
+    .flex {
+        flex-direction: column;
+    }
+
+    .machine-row {
+        padding: 14px;
+    }
+
+    .totals {
+        font-size: 1rem;
+        padding: 16px;
+    }
+}
+
+@media(max-width:480px) {
+    header button {
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .machine-row h4 {
+        font-size: 16px;
+    }
+
+    td,
+    th {
+        padding: 10px;
+    }
+}
+
+/* Machine box */
+.machine-box {
+    display: flex;
+    flex-direction: column-reverse;
+}
